@@ -2,7 +2,7 @@
 
 # Class: Task\<T\>
 
-An extended definition of `Promise<T>`.
+An extension of `Promise<T>`.
 
 A task may be canceled.
 
@@ -26,7 +26,7 @@ A task may be canceled.
 
 #### Source
 
-[future/index.ts:27](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/future/index.ts#L27)
+[future/index.ts:27](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L27)
 
 ## Properties
 
@@ -36,4 +36,4 @@ A task may be canceled.
 
 #### Source
 
-[future/index.ts:25](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/future/index.ts#L25)
+[future/index.ts:25](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L25)

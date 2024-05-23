@@ -24,7 +24,7 @@ Continue the chain.
 
 ## Source
 
-[chain.ts:5](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/chain.ts#L5)
+[chain.ts:5](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/chain.ts#L5)
 
 ## Methods
 
@@ -40,4 +40,4 @@ Ends the chain, returning the contained value.
 
 #### Source
 
-[chain.ts:7](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/chain.ts#L7)
+[chain.ts:7](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/chain.ts#L7)

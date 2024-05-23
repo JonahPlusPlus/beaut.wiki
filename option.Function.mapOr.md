@@ -34,4 +34,4 @@ Arguments passed to `mapOr` are eagerly evaluated; if you are passing the result
 
 ## Source
 
-[option/index.ts:212](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/option/index.ts#L212)
+[option/index.ts:212](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/option/index.ts#L212)

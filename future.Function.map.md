@@ -30,4 +30,4 @@ Map this future’s output to a different type, returning a new future of the re
 
 ## Source
 
-[future/index.ts:123](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/future/index.ts#L123)
+[future/index.ts:141](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L141)

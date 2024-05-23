@@ -6,6 +6,8 @@
 
 > **pipe**\<`A`\>(`a`): `A`
 
+Performs a series of operations.
+
 ### Type parameters
 
 • **A**
@@ -20,7 +22,7 @@
 
 ### Source
 
-[pipe.ts:1](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L1)
+[pipe.ts:4](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L4)
 
 ## pipe(a, ab)
 
@@ -44,7 +46,7 @@
 
 ### Source
 
-[pipe.ts:2](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L2)
+[pipe.ts:5](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L5)
 
 ## pipe(a, ab, bc)
 
@@ -72,7 +74,7 @@
 
 ### Source
 
-[pipe.ts:3](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L3)
+[pipe.ts:6](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L6)
 
 ## pipe(a, ab, bc, cd)
 
@@ -104,7 +106,7 @@
 
 ### Source
 
-[pipe.ts:4](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L4)
+[pipe.ts:7](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L7)
 
 ## pipe(a, ab, bc, cd, de)
 
@@ -140,7 +142,7 @@
 
 ### Source
 
-[pipe.ts:10](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L10)
+[pipe.ts:13](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L13)
 
 ## pipe(a, ab, bc, cd, de, ef)
 
@@ -180,7 +182,7 @@
 
 ### Source
 
-[pipe.ts:17](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L17)
+[pipe.ts:20](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L20)
 
 ## pipe(a, ab, bc, cd, de, ef, fg)
 
@@ -224,7 +226,7 @@
 
 ### Source
 
-[pipe.ts:25](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L25)
+[pipe.ts:28](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L28)
 
 ## pipe(a, ab, bc, cd, de, ef, fg, gh)
 
@@ -272,7 +274,7 @@
 
 ### Source
 
-[pipe.ts:34](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L34)
+[pipe.ts:37](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L37)
 
 ## pipe(a, ab, bc, cd, de, ef, fg, gh, hi)
 
@@ -324,7 +326,7 @@
 
 ### Source
 
-[pipe.ts:44](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L44)
+[pipe.ts:47](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L47)
 
 ## pipe(a, ab, bc, cd, de, ef, fg, gh, hi, ij)
 
@@ -380,7 +382,7 @@
 
 ### Source
 
-[pipe.ts:55](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L55)
+[pipe.ts:58](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L58)
 
 ## pipe(a, ab, bc, cd, de, ef, fg, gh, hi, ij, jk)
 
@@ -440,7 +442,7 @@
 
 ### Source
 
-[pipe.ts:67](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L67)
+[pipe.ts:70](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L70)
 
 ## pipe(a, ab, bc, cd, de, ef, fg, gh, hi, ij, jk, kl)
 
@@ -504,7 +506,7 @@
 
 ### Source
 
-[pipe.ts:80](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L80)
+[pipe.ts:83](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L83)
 
 ## pipe(a, ab, bc, cd, de, ef, fg, gh, hi, ij, jk, kl, lm)
 
@@ -572,7 +574,7 @@
 
 ### Source
 
-[pipe.ts:94](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L94)
+[pipe.ts:97](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L97)
 
 ## pipe(a, ab, bc, cd, de, ef, fg, gh, hi, ij, jk, kl, lm, mn)
 
@@ -644,7 +646,7 @@
 
 ### Source
 
-[pipe.ts:109](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L109)
+[pipe.ts:112](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L112)
 
 ## pipe(a, ab, bc, cd, de, ef, fg, gh, hi, ij, jk, kl, lm, mn, no)
 
@@ -720,7 +722,7 @@
 
 ### Source
 
-[pipe.ts:125](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L125)
+[pipe.ts:128](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L128)
 
 ## pipe(a, ab, bc, cd, de, ef, fg, gh, hi, ij, jk, kl, lm, mn, no, op)
 
@@ -800,4 +802,4 @@
 
 ### Source
 
-[pipe.ts:142](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/pipe.ts#L142)
+[pipe.ts:145](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/pipe.ts#L145)

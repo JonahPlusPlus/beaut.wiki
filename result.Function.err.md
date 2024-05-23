@@ -24,4 +24,4 @@ Converts `this` into an `Option<E>`, consuming `this`, and discarding the succes
 
 ## Source
 
-[result/index.ts:105](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/result/index.ts#L105)
+[result/index.ts:105](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/result/index.ts#L105)

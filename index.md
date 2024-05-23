@@ -20,5 +20,5 @@
 | [clone](../wiki/index.Function.clone) | Performs a structured clone of an object, catching any `DataCloneError`s. |
 | [empty](../wiki/index.Function.empty) | An empty function. |
 | [identity](../wiki/index.Function.identity) | An identity function. |
-| [pipe](../wiki/index.Function.pipe) | - |
+| [pipe](../wiki/index.Function.pipe) | Performs a series of operations. |
 | [tryCatch](../wiki/index.Function.tryCatch) | Runs a function, catching any exceptions and returning a `Result` |

@@ -22,4 +22,4 @@ This is useful for preserving ownership, since it makes the old option unusable.
 
 ## Source
 
-[future/index.ts:91](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/future/index.ts#L91)
+[future/index.ts:100](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L100)

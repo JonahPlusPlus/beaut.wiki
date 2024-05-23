@@ -37,4 +37,4 @@ The `Error` type of this future and the future returned by `f` have to match.
 
 ## Source
 
-[future/index.ts:172](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/future/index.ts#L172)
+[future/index.ts:190](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L190)

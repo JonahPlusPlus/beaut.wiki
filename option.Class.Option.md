@@ -30,7 +30,7 @@ All methods throw if the option has already been consumed.
 
 #### Source
 
-[option/index.ts:38](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/option/index.ts#L38)
+[option/index.ts:38](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/option/index.ts#L38)
 
 ## Properties
 
@@ -40,7 +40,7 @@ All methods throw if the option has already been consumed.
 
 #### Source
 
-[option/index.ts:36](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/option/index.ts#L36)
+[option/index.ts:36](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/option/index.ts#L36)
 
 ## Methods
 
@@ -54,4 +54,4 @@ All methods throw if the option has already been consumed.
 
 #### Source
 
-[option/index.ts:42](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/option/index.ts#L42)
+[option/index.ts:42](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/option/index.ts#L42)

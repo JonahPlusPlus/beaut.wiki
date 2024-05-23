@@ -20,4 +20,4 @@ An identity function.
 
 ## Source
 
-[core.ts:23](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/core.ts#L23)
+[core.ts:23](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/core.ts#L23)

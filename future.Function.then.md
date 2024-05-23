@@ -32,4 +32,4 @@ The closure must return a new future and is only run *after* successful completi
 
 ## Source
 
-[future/index.ts:140](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/future/index.ts#L140)
+[future/index.ts:158](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L158)

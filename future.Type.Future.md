@@ -25,4 +25,4 @@ The executor may return a callback to cancel the promise.
 
 ## Source
 
-[future/index.ts:115](https://github.com/JonahPlusPlus/beaut/blob/a8f7c3ab82c59e05b4931be563fc270bb08ddcf9/src/future/index.ts#L115)
+[future/index.ts:124](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L124)
