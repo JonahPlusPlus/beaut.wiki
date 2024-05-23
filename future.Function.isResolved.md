@@ -16,4 +16,4 @@ Immediately checks if a task is resolved.
 
 ## Source
 
-[future/index.ts:78](https://github.com/JonahPlusPlus/beaut/blob/8c5310a61944956a81c9a59a0ad9d739aae4a929/src/future/index.ts#L78)
+[future/index.ts:78](https://github.com/JonahPlusPlus/beaut/blob/a768b0f6a62c516ab5d342c6966e47c7b54b828e/src/future/index.ts#L78)

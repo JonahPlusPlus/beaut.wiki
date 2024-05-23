@@ -34,4 +34,4 @@ This function can be used to pass through a successful result while handling an 
 
 ## Source
 
-[result/index.ts:185](https://github.com/JonahPlusPlus/beaut/blob/8c5310a61944956a81c9a59a0ad9d739aae4a929/src/result/index.ts#L185)
+[result/index.ts:185](https://github.com/JonahPlusPlus/beaut/blob/a768b0f6a62c516ab5d342c6966e47c7b54b828e/src/result/index.ts#L185)

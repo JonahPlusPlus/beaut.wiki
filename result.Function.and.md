@@ -36,4 +36,4 @@ Arguments passed to `and` are eagerly evaluated; if you are passing the result o
 
 ## Source
 
-[result/index.ts:349](https://github.com/JonahPlusPlus/beaut/blob/8c5310a61944956a81c9a59a0ad9d739aae4a929/src/result/index.ts#L349)
+[result/index.ts:349](https://github.com/JonahPlusPlus/beaut/blob/a768b0f6a62c516ab5d342c6966e47c7b54b828e/src/result/index.ts#L349)

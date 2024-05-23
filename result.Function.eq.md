@@ -30,4 +30,4 @@ Tests for shallow equality with another result.
 
 ## Source
 
-[result/index.ts:334](https://github.com/JonahPlusPlus/beaut/blob/8c5310a61944956a81c9a59a0ad9d739aae4a929/src/result/index.ts#L334)
+[result/index.ts:334](https://github.com/JonahPlusPlus/beaut/blob/a768b0f6a62c516ab5d342c6966e47c7b54b828e/src/result/index.ts#L334)
