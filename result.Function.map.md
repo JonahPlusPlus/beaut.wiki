@@ -36,4 +36,4 @@ This function can be used to compose the results of two functions.
 
 ## Source
 
-[result/index.ts:137](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/result/index.ts#L137)
+[result/index.ts:137](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/result/index.ts#L137)

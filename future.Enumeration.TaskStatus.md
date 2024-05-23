@@ -12,7 +12,7 @@ Task status state.
 
 #### Source
 
-[future/index.ts:8](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L8)
+[future/index.ts:8](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/future/index.ts#L8)
 
 ***
 
@@ -22,7 +22,7 @@ Task status state.
 
 #### Source
 
-[future/index.ts:10](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L10)
+[future/index.ts:10](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/future/index.ts#L10)
 
 ***
 
@@ -32,4 +32,4 @@ Task status state.
 
 #### Source
 
-[future/index.ts:9](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L9)
+[future/index.ts:9](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/future/index.ts#L9)

@@ -20,4 +20,4 @@ Takes the value out of the option, leaving a `None` in its place.
 
 ## Source
 
-[option/index.ts:391](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/option/index.ts#L391)
+[option/index.ts:391](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/option/index.ts#L391)

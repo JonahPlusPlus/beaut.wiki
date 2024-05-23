@@ -20,4 +20,4 @@ Get the promise of the task.
 
 ## Source
 
-[future/index.ts:66](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L66)
+[future/index.ts:66](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/future/index.ts#L66)

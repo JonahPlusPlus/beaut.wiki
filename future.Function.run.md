@@ -22,4 +22,4 @@ Similar to `spawn`, but returns a promise instead of a task.
 
 ## Source
 
-[future/index.ts:134](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/future/index.ts#L134)
+[future/index.ts:134](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/future/index.ts#L134)

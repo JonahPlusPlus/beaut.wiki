@@ -22,4 +22,4 @@ Returns `true` if the result is `Ok`.
 
 ## Source
 
-[result/index.ts:53](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/result/index.ts#L53)
+[result/index.ts:53](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/result/index.ts#L53)

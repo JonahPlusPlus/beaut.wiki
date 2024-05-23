@@ -32,7 +32,7 @@ All methods throw if the result has already been consumed.
 
 #### Source
 
-[result/index.ts:36](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/result/index.ts#L36)
+[result/index.ts:36](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/result/index.ts#L36)
 
 ## Properties
 
@@ -42,7 +42,7 @@ All methods throw if the result has already been consumed.
 
 #### Source
 
-[result/index.ts:34](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/result/index.ts#L34)
+[result/index.ts:34](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/result/index.ts#L34)
 
 ## Methods
 
@@ -56,4 +56,4 @@ All methods throw if the result has already been consumed.
 
 #### Source
 
-[result/index.ts:40](https://github.com/JonahPlusPlus/beaut/blob/d33b0bbfe6ee29ccf00797619cd38404616f6f29/src/result/index.ts#L40)
+[result/index.ts:40](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/result/index.ts#L40)
