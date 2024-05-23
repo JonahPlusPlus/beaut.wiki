@@ -20,4 +20,4 @@ Returns `true` if the option is a `None` value.
 
 ## Source
 
-[option/index.ts:73](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/option/index.ts#L73)
+[option/index.ts:73](https://github.com/JonahPlusPlus/beaut/blob/46522b3830abb28e1ef418c55b73894727d05b7a/src/option/index.ts#L73)

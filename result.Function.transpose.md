@@ -24,4 +24,4 @@ Transposes a `Result` of an `Option` into an `Option` of a `Result`.
 
 ## Source
 
-[result/index.ts:407](https://github.com/JonahPlusPlus/beaut/blob/60fa610afa8c9a3593f853ba1647520445b0c4f7/src/result/index.ts#L407)
+[result/index.ts:407](https://github.com/JonahPlusPlus/beaut/blob/46522b3830abb28e1ef418c55b73894727d05b7a/src/result/index.ts#L407)
